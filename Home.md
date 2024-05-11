@@ -1,4 +1,4 @@
 **Welcome to the Banana_Quality_project wiki!**
 Banana Quality
 
-[Project proposal](https://docs.google.com/document/d/18GdzARkAQcWvLPu2I0t88iS7b55dwN2tK8aOmWZft3M/edit)
+[Project proposal](https://docs.google.com/document/d/1SNIOTcC9MH6iGa1h-W3ko6A34exWlOG9pcGSBrAjECs/edit?usp=sharing)
